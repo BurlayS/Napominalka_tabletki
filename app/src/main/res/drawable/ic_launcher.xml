@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://android.com"
+    xmlns:aapt="http://android.com"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Синий градиентный фон -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="15"
+                android:startY="10"
+                android:endX="95"
+                android:endY="100"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1E88E5" />
+                <item android:offset="1.0" android:color="#0D47A1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Мягкая тень под капсулой -->
+    <group
+        android:pivotX="46"
+        android:pivotY="54"
+        android:rotation="35">
+        <path
+            android:fillColor="#40001940"
+            android:pathData="M35,24 C35,17.37 40.37,12 47,12 C53.63,12 59,17.37 59,24 L59,84 C59,90.63 53.63,96 47,96 C40.37,96 35,90.63 35,84 Z" />
+    </group>
+
+    <!-- Капсула (повернута на 35 градусов) -->
+    <group
+        android:pivotX="44"
+        android:pivotY="52"
+        android:rotation="35">
+
+        <!-- Верхняя голубая половинка с градиентом -->
+        <path android:pathData="M32,22 C32,15.37 37.37,10 44,10 C50.63,10 56,15.37 56,22 L56,52 L32,52 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="32"
+                    android:startY="30"
+                    android:endX="56"
+                    android:endY="30"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#80DEEA" />
+                    <item android:offset="0.6" android:color="#26C6DA" />
+                    <item android:offset="1.0" android:color="#0097A7" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Нижняя белая половинка с тенью по краю -->
+        <path android:pathData="M32,52 L56,52 L56,82 C56,88.63 50.63,94 44,94 C37.37,94 32,88.63 32,82 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="32"
+                    android:startY="70"
+                    android:endX="56"
+                    android:endY="70"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FFFFFF" />
+                    <item android:offset="0.7" android:color="#ECEFF1" />
+                    <item android:offset="1.0" android:color="#B0BEC5" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Блик на капсуле для эффекта 3D -->
+        <path
+            android:fillColor="#66FFFFFF"
+            android:pathData="M36,23 C36,19 38,16 40,16 L40,84 C38,84 36,81 36,77 Z" />
+    </group>
+
+    <!-- Ушко будильника -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M78,46 C82,44 86,47 85,51 L76,49 Z" />
+
+    <!-- Тень под будильником -->
+    <path
+        android:fillColor="#55001940"
+        android:pathData="M72,50 A19,19 0,1 1,72 88 A19,19 0,1 1,72 50 Z" />
+
+    <!-- Корпус будильника -->
+    <path android:pathData="M70,48 A19,19 0,1 1,70 86 A19,19 0,1 1,70 48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="55"
+                android:startY="50"
+                android:endX="85"
+                android:endY="85"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#29B6F6" />
+                <item android:offset="1.0" android:color="#01579B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Темно-синий экран циферблата -->
+    <path
+        android:fillColor="#0A2463"
+        android:strokeColor="#40C4FF"
+        android:strokeWidth="1.5"
+        android:pathData="M70,52 A15,15 0,1 1,70 82 A15,15 0,1 1,70 52 Z" />
+
+    <!-- Стрелки часов (светящиеся голубые) -->
+    <path
+        android:strokeColor="#80D8FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M70,58 L70,67 L76,71" />
+
+    <!-- Центральная точка стрелок -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,65.5 A1.5,1.5 0,1 1,70 68.5 A1.5,1.5 0,1 1,70 65.5 Z" />
+
+</vector>
